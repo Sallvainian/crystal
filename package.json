@@ -57,25 +57,25 @@
     "test:windows": "playwright test windows-worktree.spec.ts"
   },
   "dependencies": {
-    "@anthropic-ai/claude-code": "^1.0.33",
+    "@anthropic-ai/claude-code": "^2.1.7",
     "@anthropic-ai/sdk": "^0.53.0",
     "@homebridge/node-pty-prebuilt-multiarch": "^0.12.0",
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "better-sqlite3": "^11.7.0",
     "bull": "^4.16.3",
     "dotenv": "^16.4.7",
     "electron-updater": "^6.6.2",
-    "glob": "^11.0.0",
+    "glob": "^12.0.0",
     "openai": "^5.1.1",
     "web-streams-polyfill": "^3.3.3"
   },
   "devDependencies": {
     "@playwright/test": "^1.52.0",
     "concurrently": "^9.1.0",
-    "electron": "^36.4.0",
+    "electron": "^36.8.1",
     "electron-builder": "^25.1.8",
     "electron-rebuild": "^3.2.9",
-    "playwright": "^1.52.0",
+    "playwright": "^1.55.1",
     "vite-plugin-electron": "^0.29.0",
     "vite-plugin-electron-renderer": "^0.14.6",
     "wait-on": "^8.0.1"
